@@ -8,6 +8,10 @@ click tower buttons to select tower. user arrow keys to move tower, press enter 
 click placed towers to see information about tower. you can sell a tower as well.
 Don't let enemies reach your base. too many of them get to your base and it is game over.  
 
+# running
+before starting the game for the first time, navigate to `libs/ncurses/` and run `make`  
+for all subsequent simply run `lua ascii-tower-defene` 
+
 # towers
 <table>
   <thead>
